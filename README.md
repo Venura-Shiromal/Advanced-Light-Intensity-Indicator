@@ -42,6 +42,30 @@ The ALII module captures ambient light data using a Light Dependent Resistor (LD
 
 ---
 
+## Build Workflow
+
+Although actual execution adjusted along the way, the intended three-phase workflow to build the hardware-only ALII is:
+
+### 1. Simulation
+1. Conduct deep-dive research into the project specifications and constraints.
+2. Design and build the filter first in LTspice to check Bode plots and verify response, then place it into the Proteus schematic.
+3. Build both timers in Proteus and simulate to find suitable component values.
+4. Build the change detector and determine suitable component values in Proteus simulation.
+5. Assemble the full schematic in Proteus and simulate to verify overall operation.
+
+### 2. Breadboard Tests
+1. Order/Buy components based on the simulation results.
+2. Build the analog frontend on a breadboard and capture the FFT of the raw LDR output on an oscilloscope.
+3. Compare FFTs before and after the filter and also try giving a 50Hz/100Hz signals to the filter to verify attenuation/filtering behavior.
+4. Build both timers on the breadboard and verify component values, adjusting as needed.
+5. Build the change detector on the breadboard to verify its behavior.
+
+### 3. PCB
+1. Design the PCB to meet project constraints using the Proteus schematic.
+2. Order the PCB from the manufacturer.
+3. Solder the finalized components from the verified breadboard tests.
+4. Test the assembled board for faults and repair any issues where possible.
+5. Finalize the hardware build.
 ## Technical Specifications & Constraints
 
 | Parameter | Specification |
