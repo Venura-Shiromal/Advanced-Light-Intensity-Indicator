@@ -37,7 +37,7 @@ The ALII module captures ambient light data using a Light Dependent Resistor (LD
 - [x] Design PCB layout
 - [x] Order PCB
 - [x] Solder PCB
-- [ ] Test for faults
+- [x] Test for faults
 - [ ] Finish up
 
 ---
