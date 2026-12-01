@@ -12,6 +12,12 @@ The ALII module captures ambient light data using a Light Dependent Resistor (LD
 
 ---
 
+## Demo Video
+
+https://github.com/user-attachments/assets/a49d198c-e45f-49ac-a13e-e385755ea6db
+
+---
+
 ## Progress
 
 - [x] Design of the filter (Sallen-Key 2nd order low pass filter at cut-off at 2Hz)
@@ -38,7 +44,7 @@ The ALII module captures ambient light data using a Light Dependent Resistor (LD
 - [x] Order PCB
 - [x] Solder PCB
 - [x] Test for faults
-- [ ] Finish up
+- [x] Finish up
 
 ---
 
